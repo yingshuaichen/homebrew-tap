@@ -16,10 +16,15 @@ brew install yingshuaichen/tap/aerotest
 brew install yingshuaichen/tap/aero-ios
 brew install yingshuaichen/tap/aero-harmony
 brew install yingshuaichen/tap/aero-android
+
+# Bary 三档原生 Rust 3D / CAD / 电影级路径追踪渲染引擎 (v2.5.0)
+brew install yingshuaichen/tap/bary-lite   # 849 KiB 无 GPU 纯 CPU 路径追踪 + STEP/SVG + 精简 MCP
+brew install yingshuaichen/tap/bary        # 3.67 MiB Metal/Vulkan GPU 路径追踪 + ReSTIR DI + MCP
+brew install yingshuaichen/tap/bary-pro    # GPU 路径追踪 + 内置 Intel OIDN 2.5.1 AI 降噪器
 ```
 
 ## 升级
 
 ```bash
-brew update && brew upgrade aero-ios aero-harmony aero-android aerotest
+brew update && brew upgrade aero-ios aero-harmony aero-android aerotest bary bary-lite bary-pro
 ```
