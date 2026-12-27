@@ -1,20 +1,20 @@
 class BaryLite < Formula
   desc "Sub-850 KiB zero-GPU Rust CAD engine, multi-core CPU path tracer, STEP/SVG exporter & Slim MCP"
   homepage "https://bary-lab.github.io/bary/"
-  version "2.5.10"
+  version "2.5.15"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/bary-lab/bary/releases/download/v2.5.10/bary-lite-macos-arm64.tar.gz"
-      sha256 "87a1c397a7a0992d8ad3036de794e569d5c2ce3c251590258cf2b725c4a46cf6"
+      url "https://github.com/bary-lab/bary/releases/download/v2.5.15/bary-lite-macos-arm64.tar.gz"
+      sha256 "d5029ad7d3a01c9d5c544a760c0b55b7f1f69f7c69e02196e850c2fbba7695cf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bary-lab/bary/releases/download/v2.5.10/bary-lite-linux-x86_64.tar.gz"
-      sha256 "cbec864a13c72035acbba24c85df180a9cb64f71f9fc09a04ef7a13c7bb9084c"
+      url "https://github.com/bary-lab/bary/releases/download/v2.5.15/bary-lite-linux-x86_64.tar.gz"
+      sha256 "30f5a5374bade7a0f6fa596de6661ec2f5dcdb013203b1741cff9148d12de531"
     end
   end
 
