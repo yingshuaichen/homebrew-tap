@@ -1,29 +1,29 @@
 class Kirch < Formula
-  desc "AI-native zero-dependency pure-Rust closed-loop hardware EDA engine (SPICE, PCB, Gerber/KiCad, 3D GLB & MCP)"
+  desc "AI-native zero-dependency pure-Rust closed-loop hardware EDA engine (SPICE, PCB, Gerber/KiCad, panel, 3D GLB & MCP)"
   homepage "https://github.com/bary-lab/kirch"
-  version "2.3.0"
+  version "2.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bary-lab/kirch/releases/download/v2.3.0/kirch-v2.3.0-macos-arm64", using: :nounzip
-      sha256 "a08648c021afd38481c6f5d086acb9928ca77bfac71b15486e1963702c790178"
+      url "https://github.com/bary-lab/kirch/releases/download/v2.4.0/kirch-v2.4.0-macos-arm64", using: :nounzip
+      sha256 "dae8aab8d8a3ea77a11462e9ede7e5379740d4d506b3fc22443226b87a50ab37"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bary-lab/kirch/releases/download/v2.3.0/kirch-v2.3.0-linux-x86_64", using: :nounzip
-      sha256 "23f32fa6d340a9cc6c93669cb0db35c280379337945703d002e4cab1da711fc0"
+      url "https://github.com/bary-lab/kirch/releases/download/v2.4.0/kirch-v2.4.0-linux-x86_64", using: :nounzip
+      sha256 "baf4de24f60908188cdd80cd477b5bc909e6f3b17f1195b16971d4ec822b0910"
     end
   end
 
   def install
-    src = OS.mac? ? "kirch-v2.3.0-macos-arm64" : "kirch-v2.3.0-linux-x86_64"
+    src = OS.mac? ? "kirch-v2.4.0-macos-arm64" : "kirch-v2.4.0-linux-x86_64"
     bin.install src => "kirch"
   end
 
   test do
-    assert_match "2.3.0", shell_output("#{bin}/kirch --version")
+    assert_match "2.4.0", shell_output("#{bin}/kirch --version")
   end
 end
