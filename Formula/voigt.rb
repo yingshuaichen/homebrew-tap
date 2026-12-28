@@ -1,5 +1,5 @@
 class Voigt < Formula
-  desc "Pure-Rust zero-unsafe 3D FEA engine (STEP AP242, multi-material, orthotropic, J2 plasticity, nonlinear, Newmark dynamics, FRF, topopt)"
+  desc "Pure-Rust zero-unsafe 3D FEA engine (curved STEP AP242, multi-material, orthotropic, J2 plasticity, nonlinear, dynamics, random PSD, topopt)"
   homepage "https://github.com/bary-lab/voigt"
   version "3.5.0"
   license "MIT"
