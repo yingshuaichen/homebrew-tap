@@ -1,20 +1,20 @@
 class Strath < Formula
-  desc "AI-native zero-unsafe pure-Rust GPU hydraulic erosion terrain & open-world generator (wgpu, 3D volumetric, GeoJSON, GeoTIFF & MCP)"
+  desc "AI-native zero-unsafe pure-Rust GPU hydraulic erosion terrain & open-world generator (wgpu, 3D volumetric, GeoJSON, GeoTIFF, OpenUSD & MCP)"
   homepage "https://github.com/bary-lab/strath"
-  version "3.4.0"
+  version "3.5.0"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/bary-lab/strath/releases/download/v3.4.0/strath-macos-arm64", using: :nounzip
-      sha256 "0dd40df2268f9f3b1997eec11e42227fd7f15912aed79a4e497a362ea3110396"
+      url "https://github.com/bary-lab/strath/releases/download/v3.5.0/strath-macos-arm64", using: :nounzip
+      sha256 "253d0d0b36a39e5176377626b6cd13f04013b394685273b1ec59d0a75365e849"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bary-lab/strath/releases/download/v3.4.0/strath-linux-x86_64", using: :nounzip
-      sha256 "94540ceaabf53db012dab16876bdc0a8347700e9b254eaa17cc5d1dcb5ad7903"
+      url "https://github.com/bary-lab/strath/releases/download/v3.5.0/strath-linux-x86_64", using: :nounzip
+      sha256 "1fa5b61a3bc9ad887695276abcaf82c496306ba22356072152647bd545870741"
     end
   end
 
@@ -24,6 +24,6 @@ class Strath < Formula
   end
 
   test do
-    assert_match "3.4.0", shell_output("#{bin}/strath --version")
+    assert_match "3.5.0", shell_output("#{bin}/strath --version")
   end
 end
