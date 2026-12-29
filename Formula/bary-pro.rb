@@ -1,20 +1,20 @@
 class BaryPro < Formula
   desc "Headless Rust GPU cinema path tracer with bundled Apache-2.0 Intel OpenImageDenoise 2.5.1"
   homepage "https://bary-lab.github.io/bary/"
-  version "2.5.70"
+  version "2.5.75"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/bary-lab/bary/releases/download/v2.5.70/bary-pro-macos-arm64.tar.gz"
-      sha256 "05c672ac67e93d125a858a6343853af05e1518b120af935ab2dc623cdb2b1598"
+      url "https://github.com/bary-lab/bary/releases/download/v2.5.75/bary-pro-macos-arm64.tar.gz"
+      sha256 "ee28eec9c3477c6a4f9f549d9f4bfe8d1e7f06a2d52c32f32bfa92cf3c47a4ee"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bary-lab/bary/releases/download/v2.5.70/bary-pro-linux-x86_64.tar.gz"
-      sha256 "9232ae0e212ba63a0dcd334a36fb68566a246dd5e94516fd1db9b77cb6b24d55"
+      url "https://github.com/bary-lab/bary/releases/download/v2.5.75/bary-pro-linux-x86_64.tar.gz"
+      sha256 "0c710c4d51bf676a74c4b7862282a435110e9813f54374fb155dbd10c64fc8db"
     end
   end
 
