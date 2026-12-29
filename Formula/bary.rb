@@ -1,20 +1,20 @@
 class Bary < Formula
   desc "Headless 3.79 MiB Rust GPU cinema path tracer, parametric CAD engine & AI-native MCP server"
   homepage "https://bary-lab.github.io/bary/"
-  version "2.5.67"
+  version "2.5.70"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/bary-lab/bary/releases/download/v2.5.67/bary-macos-arm64.tar.gz"
-      sha256 "6dcf8fb8528633155f0e5dd9c18b1f10c01a60a39bd826faf538064436752e16"
+      url "https://github.com/bary-lab/bary/releases/download/v2.5.70/bary-macos-arm64.tar.gz"
+      sha256 "544e5c976365f0394ca30e9b1cf146e3df368081704539b5e19746d3e0cb6f4b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bary-lab/bary/releases/download/v2.5.67/bary-linux-x86_64.tar.gz"
-      sha256 "10db93b57e0a9436a9ce4febd149b64df2027c784c6bbf6d3ad75b01a7d24606"
+      url "https://github.com/bary-lab/bary/releases/download/v2.5.70/bary-linux-x86_64.tar.gz"
+      sha256 "5bfebbeeac40e45c65eb18e8c07097fe83ab41fa0f18c1607cede1348553bf71"
     end
   end
 
