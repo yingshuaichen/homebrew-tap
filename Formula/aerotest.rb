@@ -1,26 +1,26 @@
 class Aerotest < Formula
   desc "Real-device verification studio & AI automation platform for Android, iOS & HarmonyOS NEXT"
   homepage "https://github.com/yingshuaichen/aerotest"
-  version "1.5.11"
+  version "1.5.12"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.11/aerotest-v1.5.11-darwin-arm64.tar.gz"
-      sha256 "99968730d1f9e0de6a0f63d0bcd35fca45ff27eeba67b49f0444455a592a927f"
+      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.12/aerotest-v1.5.12-darwin-arm64.tar.gz"
+      sha256 "c41ff82aa48a978f4e40916fff2ef9572a1a883a465c2be46c9dfd06c649171c"
     else
-      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.11/aerotest-v1.5.11-darwin-amd64.tar.gz"
-      sha256 "8cf86700ad7c53e889cfa85e6dfbffcb74c594cbce1505d0b16e29dc946b090c"
+      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.12/aerotest-v1.5.12-darwin-amd64.tar.gz"
+      sha256 "083529dd2eaa7d5cb4bb866415d6eb72cc9726f3b38d8d591fbc4b49a935bd56"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.11/aerotest-v1.5.11-linux-arm64.tar.gz"
-      sha256 "80f03e4610d7426f46c2dc1274c7dbf635d73db753cdaad9d4bd553b340d4a54"
+      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.12/aerotest-v1.5.12-linux-arm64.tar.gz"
+      sha256 "53fd3d2b38bf60f755570d5c1629ea3af910b16e31127afe3665d7e990977316"
     else
-      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.11/aerotest-v1.5.11-linux-amd64.tar.gz"
-      sha256 "559114c1628f43956400aba7325b8d9dccd3b8fa55bfeda22b82ecfe9cf2abdb"
+      url "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.12/aerotest-v1.5.12-linux-amd64.tar.gz"
+      sha256 "a953c1922b9f68230b7775c0ae4eb0639722efa0a1265855e9edd62859f92dfd"
     end
   end
 
@@ -35,6 +35,6 @@ class Aerotest < Formula
   end
 
   test do
-    assert_match "1.5.11", shell_output("#{bin}/aerotest --version")
+    assert_match "1.5.12", shell_output("#{bin}/aerotest --version")
   end
 end
